@@ -46,19 +46,19 @@ const CATEGORY_ICONS = {
 
 const HERO_SLIDES = [
   { title: "Genuine Imported Tools", subtitle: "Trusted brands, sourced directly, delivered across Pakistan" },
-  { title: "Quality You Can Trust", subtitle: "Every vendor CNIC-verified — buy with confidence" },
+  { title: "Quality You Can Trust", subtitle: "Genuine tools from local shops — buy with confidence" },
   { title: "Shipping Nationwide", subtitle: "Free delivery across Pakistan on orders over Rs. 5,000" },
 ];
 
 const STATS = [
-  { label: "Years in Business", value: 5, suffix: "+" },
-  { label: "Products Listed", value: 500, suffix: "+" },
-  { label: "Happy Customers", value: 2000, suffix: "+" },
-  { label: "Verified Vendors", value: 50, suffix: "+" },
+  { label: "Products Listed", value: PRODUCTS, suffix: "" },
+  { label: "Product Categories", value: CATEGORIES, suffix: "" },
+  { label: "Buyers Surveyed", value: 38, suffix: "" },
+  { label: "Find by Photo test photos", value: 38, suffix: " / 40" },
 ];
 const TRUST_BADGES = [
   { icon: Truck, title: "Nationwide delivery", text: "Free over Rs. 5,000" },
-  { icon: ShieldCheck, title: "Verified vendors", text: "CNIC + document checked" },
+  { icon: ShieldCheck, title: "Vendor verification", text: "Coming with our pilot" },
   { icon: RotateCcw, title: "7-day returns", text: "On damaged or wrong items" },
   { icon: Headset, title: "24/7 assistant", text: "AI + human support" },
 ];

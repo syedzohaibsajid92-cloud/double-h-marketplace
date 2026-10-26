@@ -51,8 +51,8 @@ const HERO_SLIDES = [
 ];
 
 const STATS = [
-  { label: "Products Listed", value: PRODUCTS, suffix: "" },
-  { label: "Product Categories", value: CATEGORIES, suffix: "" },
+  { label: "Products Listed", value: 40, suffix: "" },
+  { label: "Product Categories", value: 6, suffix: "" },
   { label: "Buyers Surveyed", value: 38, suffix: "" },
   { label: "Find by Photo test photos", value: 38, suffix: " / 40" },
 ];
